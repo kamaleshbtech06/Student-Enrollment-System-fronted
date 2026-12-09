@@ -5,7 +5,7 @@ A simple and user-friendly Student Enrollment System designed to manage student 
 
 ## 🚀 Live Demo
 
-[View Live Application](https://student-enrollment-system-c4708.web.app/)
+https://student-enrollment-system-c4708.web.app/
 
 ## 📌 Project Overview
 
